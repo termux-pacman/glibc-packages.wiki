@@ -18,7 +18,7 @@ pacman -S gpkg-dev
 ```
 
 ## Usage
-After installing `glibc`, you will have access to the `grun` (glibc-runner) command, read more about the command [here](https://github.com/termux-pacman/glibc-packages/wiki/About-glibc%E2%80%90runner-(grun)).
+After installing `glibc`, you will have access to the `grun` (glibc-runner) command, read more about the command [here](https://github.com/termux-pacman/glibc-packages/wiki/About-glibc-runner-(grun)).
 
 ## Helpful information:
 - [About repositories](https://github.com/termux-pacman/glibc-packages/wiki/About-repositories)
