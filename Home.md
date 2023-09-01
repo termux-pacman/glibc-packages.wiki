@@ -1,7 +1,6 @@
 The glibc-packages repository stores the sources for compiling a package and also compiles those packages based on Glibc for Termux.
 
 ## Steps to install glibc packages
-**Note:** at the moment only the `gpkg-dev` repo is accessible, the `gpkg` repo is under development and is not available for use.
 
 #### Installing and configuring pacman
 **Note:** this step is required if you are using apt as your primary package manager.
