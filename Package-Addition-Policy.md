@@ -2,7 +2,7 @@ The Termux-Pacman organization accepts requests for new packages based on the gl
 
 ### Pay attention to:
 - The request can be for any package, regardless of whether the same package on bionic exists.
-- A request for a new package is only accepted for the `gpkg` repo, requests for the `gpkg-dev` repo will be denied or changed to meet the requirements for the `gpkg` repo.
+- A request for a new package is only accepted for the `gpkg` repo, requests for the `cgct` repo will be denied or changed to meet the requirements for the `gpkg` repo.
 - In case of violation of the requirement, the request must be changed to comply with our requirements. But if nothing can be changed, the request will be rejected.
 
 ### Requirements:
